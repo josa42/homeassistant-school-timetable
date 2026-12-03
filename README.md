@@ -42,16 +42,18 @@ calendar.schule_anna:
 Nothing is stored per day. Events are generated from the timetable whenever
 something asks for them, so an edit in the panel shows up immediately.
 
+## Requirements
+
+- Home Assistant **2026.9.1** or newer
+
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=josa42&repository=homeassistant-school-timetable&category=integration)
 
-### Requirements
-
-- Home Assistant **2026.9.1** or newer
-
 [Manual installation](docs/manual_installation.md) covers adding the repository
 by hand and installing without HACS.
+<!-- ha-marketplace:exclude-end -->
 
 Restart Home Assistant, then add the integration under **Settings → Devices &
 Services → Add integration → School Timetable**. There is nothing to configure
@@ -141,6 +143,7 @@ automation:
           entity_id: light.anna_bedroom
 ```
 
+<!-- ha-marketplace:exclude-start -->
 ## Development
 
 ```sh
@@ -151,3 +154,4 @@ make dev-up    # Home Assistant in Docker on :8123, with this repo mounted
 ```
 
 See `AGENTS.md` for the design decisions behind the data model and the panel.
+<!-- ha-marketplace:exclude-end -->
